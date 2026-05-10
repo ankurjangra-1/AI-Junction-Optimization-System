@@ -1,0 +1,40 @@
+# Node
+node_modules/
+dist/
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Java
+target/
+*.class
+
+# IDE
+.idea/
+.vscode/
+.project
+.classpath
+.settings/
+
+# OS
+.DS_Store
+
+# Logs
+*.log
+
+# Env
+.env.m2/
+.venv/
+.mysql-data/
+.mysql-run/
+backend/target/
+backend/.m2/
+frontend/node_modules/
+frontend/dist/
+frontend/.npm-cache/
+ai-service/__pycache__/
+ai-service/.pytest_cache/
+ai-service/.pip-cache/
+ai-service/.cache/

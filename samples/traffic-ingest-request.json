@@ -1,0 +1,34 @@
+{
+  "junctionId": "JUNCTION-EXT-1",
+  "detection": {
+    "timestamp": "2026-05-09T21:41:30",
+    "vehicleCounts": {
+      "car": 14,
+      "truck": 3,
+      "bike": 8,
+      "bus": 1,
+      "ambulance": 0
+    },
+    "queueLengths": {
+      "north": 10,
+      "east": 6,
+      "south": 7,
+      "west": 5
+    },
+    "densityScore": 52.4,
+    "ambulanceDetected": false,
+    "violationMetrics": {
+      "redLightJumping": 1,
+      "wrongSideDriving": 0
+    },
+    "priorityDirection": "NORTH",
+    "source": "external-sensor",
+    "inferenceMillis": 42.7,
+    "detectedClasses": [
+      "car",
+      "truck",
+      "bike",
+      "bus"
+    ]
+  }
+}
